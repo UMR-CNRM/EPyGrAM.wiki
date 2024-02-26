@@ -19,4 +19,15 @@ MF - belenos/taranis:
 ECMWF:
 ------
 
-Cf. HIRLAM wiki dedicated page : <https://hirlam.org/trac/wiki/HarmonieSystemDocumentation/PostPP/EPyGrAM>
+- Pre-installation under user `~acrd`:
+
+  in your `.bash_profile`:
+  ```
+  module load python3/3.10.10-01
+  module load prgenv/intel
+  module load ecmwf-toolbox/2021.08.3.0
+  ```
+  then
+  ```python3 ~acrd/public/EPyGrAM/stable/_instal/setup_epygram.py -v -b```
+
+- or cf. HIRLAM wiki dedicated page : <https://hirlam.org/trac/wiki/HarmonieSystemDocumentation/PostPP/EPyGrAM>
