@@ -28,6 +28,6 @@ ECMWF:
   module load ecmwf-toolbox/2021.08.3.0
   ```
   then
-  ```python3 ~acrd/public/EPyGrAM/stable/_instal/setup_epygram.py -v -b```
+  ```python3 ~acrd/public/EPyGrAM/stable/_install/setup_epygram.py -v -b```
 
 - or cf. HIRLAM wiki dedicated page : <https://hirlam.org/trac/wiki/HarmonieSystemDocumentation/PostPP/EPyGrAM>
